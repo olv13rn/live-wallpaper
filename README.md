@@ -12,7 +12,15 @@ A small macOS menu bar app that puts a moving wallpaper behind your desktop icon
 
 ## Install
 
-You need macOS 13 or later and Apple's Command Line Tools (`xcode-select --install`). Xcode is not needed.
+You need macOS 13 or later, on Apple silicon or Intel.
+
+1. Download the zip from the [latest release](https://github.com/olv13rn/live-wallpaper/releases/latest) and unzip it.
+2. Drag **Live Wallpaper** into your Applications folder and open it.
+3. macOS blocks it the first time, because the app isn't signed with a paid Apple Developer account. Open **System Settings → Privacy & Security**, scroll down to the message about Live Wallpaper and click **Open Anyway**.
+
+### Build it yourself
+
+This needs Apple's Command Line Tools (`xcode-select --install`), but not Xcode. macOS doesn't block an app you built on your own Mac.
 
 ```bash
 git clone https://github.com/olv13rn/live-wallpaper.git
@@ -21,7 +29,7 @@ cd live-wallpaper
 open "build/Live Wallpaper.app"
 ```
 
-To keep it, drag `build/Live Wallpaper.app` into your Applications folder.
+`./build.sh release` makes the zip for sharing, with one app for both Apple silicon and Intel.
 
 ## Use
 
