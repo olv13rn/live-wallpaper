@@ -1,4 +1,4 @@
-# Live Wallpaper
+# Live Wallpaper 
 
 A small macOS menu bar app that puts a moving wallpaper behind your desktop icons. Pick one of five animated scenes, or loop any video you have.
 
